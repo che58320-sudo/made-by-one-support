@@ -63,3 +63,16 @@ html.motion-off .hero-art,html.motion-off .portrait img,html.motion-off .world-i
 .portrait img{z-index:2}
 .portrait:after,.art-label{z-index:4}
 html.motion-off #spirit-front{display:none}
+
+/* Keep the two hero lines together at every viewport; showcase uses unaltered game captures. */
+.hero-copy{width:100%;max-width:42rem;container-type:inline-size}
+.hero h1{font-size:clamp(1.5rem,13.1cqi,6.1rem)}
+.hero h1 span{display:block;white-space:nowrap}
+.world-stack{display:grid;gap:1.1rem}.world-stack .world-art:first-child{margin-right:0}
+.play-shot a{display:block}.play-shot img{width:100%;height:auto;object-fit:contain;background:#0b1315}
+.play-shot figcaption{display:flex;justify-content:space-between;align-items:center;gap:.5em;font-weight:650;color:#ecd4a7}
+.play-shot figcaption span{color:#dec181;font-size:1.05em}
+.showcase{padding-block:clamp(3.6rem,8vw,7.4rem);border-top:1px solid var(--line);background:radial-gradient(ellipse at 65% 20%,#24302a 0%,#10191d 70%)}
+.showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.6rem);margin-top:1.8rem}
+@media(max-width:1000px){.showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.showcase-grid{grid-template-columns:1fr}.showcase-grid .world-art{max-width:none}}
