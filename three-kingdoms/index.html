@@ -19,7 +19,27 @@
 </header>
 <main>
 <section id="marketing" class="hero" aria-labelledby="hero-title">
-  <div class="hero-art" aria-hidden="true"></div><div class="hero-haze" aria-hidden="true"></div>
+  <div class="hero-art" aria-hidden="true">
+    <svg class="dragon-scene" viewBox="0 0 1200 676" preserveAspectRatio="xMidYMid slice" focusable="false">
+      <defs>
+        <radialGradient id="eye-light"><stop stop-color="#e3fff1" stop-opacity=".94"/><stop offset=".27" stop-color="#7afbba" stop-opacity=".74"/><stop offset=".59" stop-color="#48f59b" stop-opacity=".26"/><stop offset="1" stop-color="#35f6b5" stop-opacity="0"/></radialGradient>
+        <linearGradient id="breath-light" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#9dfbe1" stop-opacity="0"/><stop offset=".55" stop-color="#a8fee7" stop-opacity=".58"/><stop offset="1" stop-color="#e8fffb" stop-opacity=".87"/></linearGradient>
+        <filter id="breath-blur" x="-35%" y="-90%" width="170%" height="280%"><feGaussianBlur stdDeviation="9"/></filter>
+      </defs>
+      <image href="art/beast.webp" x="0" y="0" width="1200" height="676" preserveAspectRatio="none"/>
+      <g class="dragon-eye" transform="translate(801 183) rotate(-23)">
+        <ellipse cx="0" cy="0" rx="54" ry="25" fill="url(#eye-light)"/><ellipse cx="0" cy="0" rx="12" ry="3" fill="#ddffec" opacity=".48"/>
+      </g>
+      <g class="dragon-breath" fill="none" stroke-linecap="round">
+        <path d="M627 309 Q578 296 521 303 T430 354 T308 362" stroke="url(#breath-light)" stroke-width="39" filter="url(#breath-blur)"/>
+        <path d="M626 313 C587 301 545 332 501 325 S412 363 348 367 S281 354 240 378" stroke="url(#breath-light)" stroke-width="6" opacity=".44" filter="url(#breath-blur)"/>
+      </g>
+      <g class="dragon-breath late" fill="none" stroke-linecap="round">
+        <path d="M591 323 C542 315 482 342 452 357 S363 375 313 377" stroke="url(#breath-light)" stroke-width="27" opacity=".66" filter="url(#breath-blur)"/>
+        <path d="M620 308 C560 310 540 340 477 338 S393 371 369 372" stroke="url(#breath-light)" stroke-width="3" opacity=".35"/>
+      </g>
+    </svg>
+  </div><div class="hero-haze" aria-hidden="true"></div>
   <div class="embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="frame hero-inner">
     <div class="hero-copy">
@@ -31,14 +51,14 @@
     </div>
     <div class="hero-side"><span>MADE BY ONE</span><span class="line"></span><span>洛水 · 亂世開卷</span></div>
   </div>
-  <div class="frame metrics"><div><strong>64</strong><span>位武將</span></div><div><strong>5v5</strong><span>陣容交鋒</span></div><div><strong>6</strong><span>章主線</span></div><div class="platform">iPhone 版・準備上架</div></div>
+  <div class="frame metrics"><div><strong>64</strong><span>位武將</span></div><div><strong>5v5</strong><span>陣容交鋒</span></div><div><strong>6</strong><span>章主線</span></div><div class="platform"><span>iPhone 版・準備上架</span><button type="button" id="motion-toggle" aria-pressed="false" hidden>暫停特效</button></div></div>
 </section>
 
 <section id="roster" class="roster" aria-labelledby="roster-title">
   <div class="frame">
     <div class="section-head" data-reveal><p class="eyebrow"><span></span> 武將列傳</p><h2 id="roster-title">名將上陣，<em>各有神通</em></h2><p>破甲、突擊、鼓舞。先看懂各自的招，再排出你的五人陣容。</p></div>
     <div class="roster-grid">
-      <div class="portrait"><img id="portrait" src="art/guanyu.webp" alt="關羽遊戲原版立繪" width="620" height="740" loading="lazy"><span class="art-label">遊戲原版立繪</span></div>
+      <div class="portrait" data-aura="guanyu"><div class="hero-aura" aria-hidden="true"></div><div class="hero-orbit" aria-hidden="true"></div><img id="portrait" src="art/guanyu.webp" alt="關羽遊戲原版立繪" width="620" height="740" loading="lazy"><span class="art-label">遊戲原版立繪</span></div>
       <div class="roster-detail">
         <div class="pickers" role="tablist" aria-label="切換武將">
           <button type="button" role="tab" id="tab-guanyu" aria-controls="hero-panel" aria-selected="true" data-hero="guanyu">關羽</button>
@@ -62,7 +82,7 @@
     <div class="journey-copy" data-reveal><p class="eyebrow"><span></span> 主線與副本</p><h2 id="journey-title">先闖洛陽，<br>再戰<em>四象巨獸</em>。</h2>
       <dl class="modes"><div><dt>六章主線</dt><dd>從洛陽出發，踏過虎牢、官渡與赤壁。普通打完，再試地獄戰役。</dd></div><div><dt>天魔入侵</dt><dd>每日挑戰，換一套陣容，試試不同武將的出招順序。</dd></div><div><dt>四象戰場</dt><dd>迎戰巨獸，用器靈和裝備補強隊伍。</dd></div></dl>
     </div>
-    <div class="world-stack"><figure class="world-art"><img src="art/cover.webp" alt="關羽與《逆天三國修仙錄》原版遊戲封面" width="1672" height="941" loading="lazy"><figcaption>洛水卷・原版封面</figcaption></figure><figure class="world-art secondary-art"><img src="art/land.webp" alt="洛水天宮的遊戲場景美術" width="1672" height="941" loading="lazy"><figcaption>洛水天宮・遊戲場景</figcaption></figure></div>
+    <div class="world-stack"><figure class="world-art"><img src="art/cover.webp" alt="關羽與《逆天三國修仙錄》原版遊戲封面" width="1672" height="941" loading="lazy"><figcaption>洛水卷・原版封面</figcaption></figure><figure class="world-art secondary-art"><div class="world-image"><img src="art/land.webp" alt="洛水天宮的遊戲場景美術" width="1672" height="941" loading="lazy"><div class="cloud-band" aria-hidden="true"></div><div class="cloud-band cloud-late" aria-hidden="true"></div><div class="palace-glint" aria-hidden="true"></div></div><figcaption>洛水天宮・遊戲場景</figcaption></figure></div>
   </div>
 </section>
 

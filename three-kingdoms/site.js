@@ -14,6 +14,7 @@ function select(tab){
  for(const f of ['name','trait','move','description'])document.getElementById('hero-'+f).textContent=h[f];
  portrait.alt=h.name+'遊戲原版立繪';
  portrait.src='art/'+key+'.webp';
+ portrait.parentElement.dataset.aura=key;
 }
 portrait.addEventListener('load',()=>{portrait.classList.remove('swap');void portrait.offsetWidth;portrait.classList.add('swap')});
 for(const [i,b] of tabs.entries()){
@@ -27,3 +28,14 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduc
  const observer=new IntersectionObserver(entries=>{for(const it of entries)if(it.isIntersecting){it.target.classList.add('show');observer.unobserve(it.target)}},{threshold:.17});
  document.querySelectorAll('[data-reveal]').forEach(el=>observer.observe(el));
 }
+
+const motionToggle=document.getElementById('motion-toggle');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+const showMotionControl=()=>{motionToggle.hidden=reduced.matches;};
+showMotionControl();
+reduced.addEventListener('change',showMotionControl);
+motionToggle.addEventListener('click',()=>{
+ const paused=document.documentElement.classList.toggle('motion-off');
+ motionToggle.setAttribute('aria-pressed',String(paused));
+ motionToggle.textContent=paused?'播放特效':'暫停特效';
+});

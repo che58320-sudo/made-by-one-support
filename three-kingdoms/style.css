@@ -15,3 +15,42 @@
 @media(max-width:600px){html{scroll-padding-top:87px}.mast{justify-content:space-between;gap:.4rem 1rem;padding:.5rem 1.05rem}.mast .brand{font-size:.93rem}.mast nav{flex-basis:100%;justify-content:space-between;gap:.2rem}.mast nav a{font-size:.88rem}.hero-art{background-size:auto 62%;background-position:70% top;background-repeat:no-repeat}.hero{min-height:0}.hero-inner{padding-block:clamp(11.7rem,64vw,18rem) 1.45rem}.hero-haze{background:linear-gradient(0deg,#0c1518 15%,#0e191b 42%,#111c1edd 56%,#141c2080 70%,#11181c08 94%),linear-gradient(90deg,#111c2159,#111c2100 80%)}.hero h1{font-size:clamp(2.62rem,10vw,3.7rem);margin:.65rem 0}.pitch{font-size:1.3rem}.lede{font-size:1rem;margin-top:.65rem}.metrics{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:.35rem}.metrics>div{padding:.55rem .15rem .3rem .62rem;display:block}.metrics strong,.metrics span{display:block}.metrics span{font-size:.9rem;margin-top:.25rem}.metrics .platform{grid-column:1/-1;border:0;padding-left:0;text-align:left;font-size:.92rem}.roster-grid{display:flex;flex-direction:column;margin-top:1.35rem;gap:1rem}.portrait{height:clamp(300px,89vw,440px);order:1}.roster-detail{width:100%;display:contents}.pickers{width:100%;order:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.35rem;padding-bottom:.35rem;border:0}.pickers button{padding:0 .3rem}.trait{margin-top:0}#hero-panel{width:100%;order:2;min-height:0}.art-label{bottom:1.25rem;left:1.3rem}.foot{gap:.85rem}.foot small{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.embers{display:none}}
 .world-stack .world-art{position:relative}.world-stack .secondary-art{width:70%;margin:-1.3rem 0 0 auto;z-index:1;box-shadow:0 18px 30px #06121a80}.world-stack .secondary-art:before{display:none}.world-stack .world-art:first-child{margin-right:5%}.world-stack .secondary-art figcaption{color:#efd8b6}
+
+/* Animation layers are pinned to the actual game art, not to the page copy. */
+.hero-art{background:none;overflow:hidden}
+.dragon-scene{width:100%;height:100%;display:block}
+.dragon-eye{mix-blend-mode:screen;animation:dragon-eye 7.8s ease-in-out infinite}
+.dragon-breath{mix-blend-mode:screen;transform-origin:620px 308px;animation:dragon-breath 8.6s ease-out infinite}
+.dragon-breath.late{animation-delay:-3.4s}
+@keyframes dragon-eye{0%,26%,71%,100%{opacity:.14}37%{opacity:.42}48%,54%{opacity:.88}62%{opacity:.38}}
+@keyframes dragon-breath{0%,18%{opacity:0;transform:translate(16px,-6px) scaleX(.86)}39%{opacity:.64}56%{opacity:.33}77%,100%{opacity:0;transform:translate(-78px,22px) scaleX(1.26)}}
+.metrics .platform{gap:.65rem;flex-wrap:wrap}
+.metrics .platform span{color:#ffdfae}
+#motion-toggle{padding:.22rem .6rem;min-height:38px;border:1px solid #e6c18270;background:#132124b0;color:#ffe3ae;font-size:.82rem;white-space:nowrap;cursor:pointer}
+#motion-toggle:hover{background:#354043}
+#motion-toggle[hidden]{display:none}
+.portrait{--aura:#72f2bb;--spark:#d0fff5}
+.portrait[data-aura=zhaoyun]{--aura:#6eacff;--spark:#d5f0ff}
+.portrait[data-aura=diaochan]{--aura:#f785d3;--spark:#ffe7f7}
+.portrait[data-aura=lubu]{--aura:#ff825c;--spark:#fff2c5}
+.hero-aura,.hero-orbit{position:absolute;pointer-events:none;inset:0;overflow:hidden}
+.hero-aura{background:radial-gradient(ellipse at 50% 54%,color-mix(in srgb,var(--aura) 60%,transparent),transparent 55%);animation:chi 6.8s ease-in-out infinite;opacity:.35;mix-blend-mode:screen}
+.hero-orbit{z-index:2;inset:48% 8% 11%;mask-image:radial-gradient(ellipse at 50% 65%,#000 22%,#000 50%,transparent 76%);transform:rotate(-9deg);mix-blend-mode:screen}
+.hero-orbit:before,.hero-orbit:after{content:"";position:absolute;inset:25% 2% 12%;border-radius:50%;border:1px solid transparent;border-bottom-color:var(--aura);border-right-color:var(--aura);filter:drop-shadow(0 0 5px var(--aura));animation:orbit-drift 6.8s ease-out infinite}
+.hero-orbit:after{inset:17% 7% 19%;border-bottom-color:var(--spark);animation-delay:-3.4s}
+.portrait img{animation:portrait-sway 7.5s ease-in-out infinite}
+.portrait img.swap{animation:arrive .38s both,portrait-sway 7.5s .39s ease-in-out infinite}
+@keyframes chi{0%,100%{opacity:.19;transform:scale(.91)}50%{opacity:.48;transform:scale(1.12)}}
+@keyframes portrait-sway{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes orbit-drift{0%,17%{opacity:0;scale:.82;translate:0 16px}39%{opacity:.72}77%,100%{opacity:0;scale:1.22;translate:0 -20px}}
+.world-image{position:relative;overflow:hidden;isolation:isolate}
+.world-image img{animation:scenery-drift 16s ease-in-out infinite;transform-origin:58% 32%}
+.cloud-band{position:absolute;z-index:1;inset:19% 0 38%;pointer-events:none;background:radial-gradient(ellipse 26% 25% at 35% 41%,#fff9df95,transparent 100%),radial-gradient(ellipse 37% 13% at 62% 52%,#fcf4df8a,transparent 100%);filter:blur(5px);mix-blend-mode:screen;animation:cloud-flow 15s ease-in-out infinite}
+.cloud-late{inset:23% 1% 34%;animation-delay:-7.5s;animation-duration:17s}
+.palace-glint{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 22% 15% at 53% 24%,#fff0b478,transparent);mix-blend-mode:screen;animation:chi 9s ease-in-out infinite}
+@keyframes scenery-drift{0%,100%{transform:scale(1.01)}50%{transform:scale(1.045) translateX(-1%)}}
+@keyframes cloud-flow{0%,100%{opacity:0;transform:translateX(-46%)}40%{opacity:.87}78%{opacity:.25;transform:translateX(43%)}92%{opacity:0;transform:translateX(55%)}}
+html.motion-off .dragon-eye,html.motion-off .dragon-breath,html.motion-off .hero-aura,html.motion-off .hero-orbit,html.motion-off .cloud-band,html.motion-off .palace-glint,html.motion-off .embers{visibility:hidden}
+html.motion-off .hero-art,html.motion-off .portrait img,html.motion-off .world-image img{animation:none!important}
+@media(max-width:600px){.hero-art{height:62%;bottom:auto}.hero-art .dragon-scene{height:100%}.metrics .platform{display:flex;justify-content:space-between}.metrics .platform span{font-size:.88rem}.hero-orbit{inset:45% 3% 7%}}
+@media(prefers-reduced-motion:reduce){.dragon-eye,.dragon-breath,.hero-orbit,.cloud-band,.palace-glint{display:none}}
