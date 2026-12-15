@@ -8,8 +8,8 @@
 <meta property="og:type" content="website"><meta property="og:title" content="逆天三國修仙錄｜洛水卷">
 <meta property="og:description" content="看過三國名將修仙嗎？這一戰，拚的是修為。">
 <meta property="og:image" content="https://che58320-sudo.github.io/made-by-one-support/three-kingdoms/art/cover.webp">
-<link rel="icon" href="art/icon.webp"><link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<link rel="icon" href="art/icon.webp"><link rel="stylesheet" href="style.css?v=game-aura">
+<script src="site.js?v=game-aura" defer></script><script src="roster-fx.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#marketing">跳至遊戲介紹</a>
@@ -58,7 +58,7 @@
   <div class="frame">
     <div class="section-head" data-reveal><p class="eyebrow"><span></span> 武將列傳</p><h2 id="roster-title">名將上陣，<em>各有神通</em></h2><p>破甲、突擊、鼓舞。先看懂各自的招，再排出你的五人陣容。</p></div>
     <div class="roster-grid">
-      <div class="portrait" data-aura="guanyu"><div class="hero-aura" aria-hidden="true"></div><div class="hero-orbit" aria-hidden="true"></div><img id="portrait" src="art/guanyu.webp" alt="關羽遊戲原版立繪" width="620" height="740" loading="lazy"><span class="art-label">遊戲原版立繪</span></div>
+      <div class="portrait" data-aura="guanyu"><canvas id="spirit-back" class="spirit-canvas" width="578" height="551" aria-hidden="true"></canvas><img id="portrait" src="art/guanyu.webp" alt="關羽遊戲原版立繪" width="620" height="740" loading="lazy"><canvas id="spirit-front" class="spirit-canvas" width="578" height="551" aria-hidden="true"></canvas><span class="art-label">遊戲原版立繪</span></div>
       <div class="roster-detail">
         <div class="pickers" role="tablist" aria-label="切換武將">
           <button type="button" role="tab" id="tab-guanyu" aria-controls="hero-panel" aria-selected="true" data-hero="guanyu">關羽</button>

@@ -54,3 +54,12 @@ html.motion-off .dragon-eye,html.motion-off .dragon-breath,html.motion-off .hero
 html.motion-off .hero-art,html.motion-off .portrait img,html.motion-off .world-image img{animation:none!important}
 @media(max-width:600px){.hero-art{height:62%;bottom:auto}.hero-art .dragon-scene{height:100%}.metrics .platform{display:flex;justify-content:space-between}.metrics .platform span{font-size:.88rem}.hero-orbit{inset:45% 3% 7%}}
 @media(prefers-reduced-motion:reduce){.dragon-eye,.dragon-breath,.hero-orbit,.cloud-band,.palace-glint{display:none}}
+
+
+/* Original game aura is painted in canvases behind and in front of the portrait. */
+.spirit-canvas{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;pointer-events:none}
+#spirit-back{z-index:1}
+#spirit-front{z-index:3;mix-blend-mode:screen}
+.portrait img{z-index:2}
+.portrait:after,.art-label{z-index:4}
+html.motion-off #spirit-front{display:none}
