@@ -10,12 +10,20 @@
 <meta property="og:image" content="https://che58320-sudo.github.io/made-by-one-support/three-kingdoms/art/cover.webp">
 <link rel="icon" href="art/icon.webp"><link rel="stylesheet" href="style.css?v=play-gallery">
 <script src="site.js?v=game-aura" defer></script><script src="roster-fx.js" defer></script>
+<style>
+.promo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;align-items:start}
+.promo-grid .promo-card{margin:0;min-width:0;overflow:hidden}
+.promo-grid .promo-card a{display:block}
+.promo-grid .promo-card img{display:block;width:100%;height:auto;object-fit:contain;aspect-ratio:auto}
+.promo-grid .promo-card figcaption{display:flex;justify-content:space-between;align-items:center;gap:.75rem}
+@media(max-width:680px){.promo-grid{grid-template-columns:minmax(0,1fr);gap:1rem}}
+</style>
 </head>
 <body>
 <a class="skip" href="#marketing">跳至遊戲介紹</a>
 <header class="mast">
   <a class="brand" href="#top"><span class="seal" aria-hidden="true">逆</span><span>逆天三國修仙錄</span></a>
-  <nav aria-label="網站導覽"><a href="#marketing">遊戲介紹</a><a href="#roster">武將</a><a href="#support">客服</a><a href="#privacy">隱私權</a></nav>
+  <nav aria-label="網站導覽"><a href="#marketing">遊戲介紹</a><a href="#roster">武將</a><a href="#promo">宣傳圖</a><a href="#support">客服</a><a href="#privacy">隱私權</a></nav>
 </header>
 <main>
 <section id="marketing" class="hero" aria-labelledby="hero-title">
@@ -89,7 +97,26 @@
 <section class="showcase" aria-labelledby="showcase-title">
   <div class="frame">
     <div class="section-head"><p class="eyebrow"><span></span> 戰鬥實錄</p><h2 id="showcase-title">名將出招，<em>仙術現形</em></h2><p>遊戲內戰鬥截圖，點圖可看大招細節。</p></div>
-    <div class="showcase-grid"><figure class="world-art play-shot"><a href="art/ult-guanyu.webp" target="_blank" rel="noopener" aria-label="放大：關羽・水淹七軍"><img src="art/ult-guanyu.webp" alt="戰鬥中關羽施放大招水淹七軍，招式名稱顯示在畫面上" width="1280" height="720" loading="lazy"></a><figcaption>關羽・水淹七軍<span aria-hidden="true">↗</span></figcaption></figure><figure class="world-art play-shot"><a href="art/ult-zhaoyun.webp" target="_blank" rel="noopener" aria-label="放大：趙雲・長坂・蒼龍破霄"><img src="art/ult-zhaoyun.webp" alt="戰鬥中趙雲施放大招長坂・蒼龍破霄，招式名稱顯示在畫面上" width="1280" height="720" loading="lazy"></a><figcaption>趙雲・長坂・蒼龍破霄<span aria-hidden="true">↗</span></figcaption></figure><figure class="world-art play-shot"><a href="art/ult-diaochan.webp" target="_blank" rel="noopener" aria-label="放大：貂蟬・閉月天舞・萬軍同鳴"><img src="art/ult-diaochan.webp" alt="戰鬥中貂蟬施放大招，招式名稱顯示在畫面上" width="1280" height="720" loading="lazy"></a><figcaption>貂蟬・TEMP<span aria-hidden="true">↗</span></figcaption></figure></div>
+    <div class="showcase-grid"><figure class="world-art play-shot"><a href="art/ult-guanyu.webp" target="_blank" rel="noopener" aria-label="放大：關羽・水淹七軍"><img src="art/ult-guanyu.webp" alt="戰鬥中關羽施放大招水淹七軍，招式名稱顯示在畫面上" width="1280" height="720" loading="lazy"></a><figcaption>關羽・水淹七軍<span aria-hidden="true">↗</span></figcaption></figure><figure class="world-art play-shot"><a href="art/ult-zhaoyun.webp" target="_blank" rel="noopener" aria-label="放大：趙雲・長坂・蒼龍破霄"><img src="art/ult-zhaoyun.webp" alt="戰鬥中趙雲施放大招長坂・蒼龍破霄，招式名稱顯示在畫面上" width="1280" height="720" loading="lazy"></a><figcaption>趙雲・長坂・蒼龍破霄<span aria-hidden="true">↗</span></figcaption></figure><figure class="world-art play-shot"><a href="art/ult-diaochan.webp" target="_blank" rel="noopener" aria-label="放大：貂蟬・閉月天舞・萬軍同鳴"><img src="art/ult-diaochan.webp" alt="戰鬥中貂蟬施放大招，招式名稱顯示在畫面上" width="1280" height="720" loading="lazy"></a><figcaption>貂蟬・閉月天舞・萬軍同鳴<span aria-hidden="true">↗</span></figcaption></figure></div>
+  </div>
+</section>
+
+
+<section id="promo" class="showcase" aria-labelledby="promo-title">
+  <div class="frame">
+    <div class="section-head"><p class="eyebrow"><span></span> 遊戲宣傳圖</p><h2 id="promo-title">三國仙途，<em>一覽精彩</em></h2><p>以先前實機畫面製作的宣傳圖，點圖可放大。各圖製作版本不同，介面以遊戲內最新版本為準。</p></div>
+    <div class="promo-grid">
+      <figure class="world-art promo-card"><a href="art/tk-promo-01-cover.webp" target="_blank" rel="noopener" aria-label="放大：開啟仙途・逆天改命"><img src="art/tk-promo-01-cover.webp" alt="開啟仙途・逆天改命・遊戲宣傳圖" width="1695" height="1165" loading="lazy" decoding="async"></a><figcaption>開啟仙途・逆天改命<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-02-battle.webp" target="_blank" rel="noopener" aria-label="放大：天魔降世・名將逆天"><img src="art/tk-promo-02-battle.webp" alt="天魔降世・名將逆天・遊戲宣傳圖" width="1704" height="786" loading="lazy" decoding="async"></a><figcaption>天魔降世・名將逆天<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-03-divine-skills.webp" target="_blank" rel="noopener" aria-label="放大：專屬神通演出"><img src="art/tk-promo-03-divine-skills.webp" alt="專屬神通演出・遊戲宣傳圖" width="1695" height="1165" loading="lazy" decoding="async"></a><figcaption>專屬神通演出<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-04-officers.webp" target="_blank" rel="noopener" aria-label="放大：群英集結・傳奇降臨"><img src="art/tk-promo-04-officers.webp" alt="群英集結・傳奇降臨・遊戲宣傳圖" width="1695" height="1165" loading="lazy" decoding="async"></a><figcaption>群英集結・傳奇降臨<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-05-tavern.webp" target="_blank" rel="noopener" aria-label="放大：酒館招募・名將雲集"><img src="art/tk-promo-05-tavern.webp" alt="酒館招募・名將雲集・遊戲宣傳圖" width="1695" height="1165" loading="lazy" decoding="async"></a><figcaption>酒館招募・名將雲集<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-06-campaign.webp" target="_blank" rel="noopener" aria-label="放大：主線征途・逆天問道"><img src="art/tk-promo-06-campaign.webp" alt="主線征途・逆天問道・遊戲宣傳圖" width="1695" height="1165" loading="lazy" decoding="async"></a><figcaption>主線征途・逆天問道<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-07-town.webp" target="_blank" rel="noopener" aria-label="放大：城鎮行旅・百業修行"><img src="art/tk-promo-07-town.webp" alt="城鎮行旅・百業修行・遊戲宣傳圖" width="1704" height="786" loading="lazy" decoding="async"></a><figcaption>城鎮行旅・百業修行<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-08-trial-tower.webp" target="_blank" rel="noopener" aria-label="放大：登天試煉塔"><img src="art/tk-promo-08-trial-tower.webp" alt="登天試煉塔・遊戲宣傳圖" width="1695" height="1165" loading="lazy" decoding="async"></a><figcaption>登天試煉塔<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-09-four-guardians.webp" target="_blank" rel="noopener" aria-label="放大：四象戰場・挑戰神獸"><img src="art/tk-promo-09-four-guardians.webp" alt="四象戰場・挑戰神獸・遊戲宣傳圖" width="1704" height="786" loading="lazy" decoding="async"></a><figcaption>四象戰場・挑戰神獸<span aria-hidden="true">↗</span></figcaption></figure>
+      <figure class="world-art promo-card"><a href="art/tk-promo-10-arena.webp" target="_blank" rel="noopener" aria-label="放大：山河競技・逐鹿天下"><img src="art/tk-promo-10-arena.webp" alt="山河競技・逐鹿天下・遊戲宣傳圖" width="1695" height="1165" loading="lazy" decoding="async"></a><figcaption>山河競技・逐鹿天下<span aria-hidden="true">↗</span></figcaption></figure>
+    </div>
   </div>
 </section>
 
