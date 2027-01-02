@@ -17,6 +17,12 @@
 .promo-grid .promo-card img{display:block;width:100%;height:auto;object-fit:contain;aspect-ratio:auto}
 .promo-grid .promo-card figcaption{display:flex;justify-content:space-between;align-items:center;gap:.75rem}
 @media(max-width:680px){.promo-grid{grid-template-columns:minmax(0,1fr);gap:1rem}}
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.1rem;margin-top:1.25rem}
+.hero-actions .cta{margin:0;min-height:44px;text-align:center}
+.hero-more{display:inline-flex;align-items:center;gap:.35rem;min-height:44px;color:#ffe5b2;text-decoration:underline;text-underline-offset:.25em;font-weight:650}
+.hero-more:hover,.hero-more:focus-visible{color:white}
+.download-note{margin:.7rem 0 0;color:#eee5cf;font-size:.85rem;line-height:1.5}
+@media(max-width:600px){.hero-actions{gap:.45rem .9rem;margin-top:1rem}.hero-actions .cta{max-width:100%}.download-note{font-size:.8rem}}
 </style>
 </head>
 <body>
@@ -55,11 +61,15 @@
       <h1 id="hero-title"><span>看過三國名將</span> <span>修仙嗎？</span></h1>
       <p class="pitch">這一戰，拚的是修為。</p>
       <p class="lede">關羽引江潮，趙雲喚雷龍。召集魏、蜀、吳與群雄，帶你的五人陣容殺進亂世。</p>
-      <a class="cta" href="#roster">一覽武將仙術</a>
+      <div class="hero-actions" aria-label="遊戲下載與介紹">
+        <a class="cta" href="https://apps.apple.com/tw/app/id6847452783">App Store 免費下載</a>
+        <a class="hero-more" href="#roster">一覽武將仙術 <span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="download-note">iPhone · iOS 17.0 以上 · 免費下載，含選購內購</p>
     </div>
     <div class="hero-side"><span>MADE BY ONE</span><span class="line"></span><span>洛水 · 亂世開卷</span></div>
   </div>
-  <div class="frame metrics"><div><strong>64</strong><span>位武將</span></div><div><strong>5v5</strong><span>陣容交鋒</span></div><div><strong>6</strong><span>章主線</span></div><div class="platform"><span>iPhone 版・準備上架</span><button type="button" id="motion-toggle" aria-pressed="false" hidden>暫停特效</button></div></div>
+  <div class="frame metrics"><div><strong>64</strong><span>位武將</span></div><div><strong>5v5</strong><span>陣容交鋒</span></div><div><strong>6</strong><span>章主線</span></div><div class="platform"><span>iPhone 版・正式上線</span><button type="button" id="motion-toggle" aria-pressed="false" hidden>暫停特效</button></div></div>
 </section>
 
 <section id="roster" class="roster" aria-labelledby="roster-title">
